@@ -30,11 +30,8 @@ The agent follows a ReAct (Reasoning and Acting) approach, enabling it to reason
 ### 🧮 Calculator Tool Execution
 ![Calculator Tool](images/calculator_tool.png)
 
-### 📄 Document Search
+### 📄 Document Search Agent Response
 ![Document Search](images/document_search.png)
-
-### 🤖 Agent Response
-![Agent Response](images/agent_response.png)
 
 ---
 
